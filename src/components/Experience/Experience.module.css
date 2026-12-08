@@ -1,110 +1,167 @@
 .experience {
-  padding: 4rem 2rem;
+  padding: 2rem 2rem;
   max-width: 1200px;
   margin: 0 auto;
   background-color: #f9f9f9;
 }
 
-.experience h2 {
+.heading {
   text-align: center;
-  margin-bottom: 2rem;
+  margin-bottom: 2.25rem;
   color: #333;
+  font-size: 1.75rem;
 }
 
-.experienceList {
+.companyList {
   display: flex;
   flex-direction: column;
   gap: 1.5rem;
 }
 
-.experienceItem {
-  background-color: white;
-  padding: 1.5rem;
-  border-radius: 8px;
-  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+.companyCard {
+  background-color: #ffffff;
+  border: 1px solid #e2e8f0;
+  padding: 1.75rem 2rem;
+  border-radius: 12px;
+  box-shadow: 0 1px 3px rgba(15, 23, 42, 0.05);
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.companyCard:hover {
+  border-color: #cbd5e1;
+  box-shadow: 0 6px 16px rgba(15, 23, 42, 0.06);
+}
+
+/* Clean, understated company header */
+.companyHeader {
+  padding-bottom: 0.9rem;
+  margin-bottom: 1.25rem;
+  border-bottom: 1px solid #f1f5f9;
+}
+
+.companyName {
+  margin: 0;
+  font-size: 1.25rem;
+  font-weight: 700;
+  letter-spacing: -0.015em;
+  color: #0f172a;
+}
+
+.roleTimeline {
+  display: flex;
+  flex-direction: column;
+}
+
+.roleItem {
   position: relative;
-  overflow: hidden;
+  padding-left: 1.5rem;
+  padding-bottom: 1.5rem;
 }
 
-.experienceItem:hover {
-  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.1);
-}
-
-.experienceItem::before {
+.roleItem::before {
   content: '';
   position: absolute;
+  left: 4px;
+  top: 0.65rem;
+  bottom: 0;
+  width: 1.5px;
+  background-color: #e2e8f0;
+}
+
+.lastRole {
+  padding-bottom: 0;
+}
+
+.lastRole::before {
+  display: none;
+}
+
+.timelineDot {
+  position: absolute;
   left: 0;
-  top: 0;
-  height: 100%;
-  width: 4px;
-  background: linear-gradient(to bottom, #007bff, #00a6ff);
+  top: 0.45rem;
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+  background-color: #2563eb;
 }
 
-.experienceItem h3 {
-  color: #333;
-  margin-bottom: 0.25rem;
-  font-size: 1.4rem;
+.roleHeader {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  flex-wrap: wrap;
+  margin-bottom: 0.75rem;
 }
 
-.experienceItem h4 {
-  color: #666;
-  margin-bottom: 0.25rem;
-  font-size: 1.1rem;
+/* Distinct role title below the company header */
+.roleTitle {
+  margin: 0;
+  font-size: 1rem;
+  font-weight: 600;
+  color: #334155;
 }
 
-.experienceItem .period {
-  color: #007bff;
-  margin-bottom: 1rem;
+.period {
+  color: #475569;
+  background-color: #f1f5f9;
+  padding: 0.25rem 0.75rem;
+  border-radius: 999px;
+  font-size: 0.82rem;
   font-weight: 500;
-  display: inline-block;
-  padding: 0.2rem 0.75rem;
-  background-color: rgba(0, 123, 255, 0.1);
-  border-radius: 15px;
-  font-size: 0.9rem;
+  font-variant-numeric: tabular-nums;
 }
 
 .achievementsList {
-  list-style-type: none;
+  list-style: none;
   padding: 0;
   margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.6rem;
 }
 
 .achievementItem {
   position: relative;
-  padding-left: 1.5rem;
-  margin-bottom: 0.5rem;
-  color: #555;
-  line-height: 1.4;
+  padding-left: 1.15rem;
+  color: #475569;
+  font-size: 0.94rem;
+  line-height: 1.55;
 }
-
 
 .achievementItem::before {
-  content: "→";
+  content: '';
   position: absolute;
   left: 0;
-  color: #007bff;
-  font-weight: bold;
+  top: 0.6em;
+  width: 5px;
+  height: 5px;
+  border-radius: 50%;
+  background-color: #94a3b8;
 }
 
+.highlight {
+  font-weight: 600;
+  color: #0f172a;
+  background-color: #f8fafc;
+  border: 1px solid #e2e8f0;
+  padding: 0.02rem 0.3rem;
+  border-radius: 4px;
+}
 
 @media (max-width: 768px) {
   .experience {
     padding: 2rem 1rem;
   }
-  
-  .experienceItem {
+
+  .companyCard {
     padding: 1.25rem;
   }
-  
-  .experienceItem h3 {
-    font-size: 1.2rem;
-  }
-  
-  .experienceItem h4 {
-    font-size: 1rem;
-  }
-  
-  .achievementItem {
-    padding-left: 1.25rem;
+
+  .roleHeader {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.4rem;
   }
 }

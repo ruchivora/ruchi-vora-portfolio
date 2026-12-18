@@ -1,43 +1,44 @@
 .blog {
-  padding: 2.5rem 2rem;
-  max-width: 1200px;
-  margin: 50px auto;
-  background-color: #f8fafc;
+  padding: 3rem 2rem 4.5rem;
+  max-width: 1080px;
+  margin: 0 auto;
+  border-top: 1px solid rgba(255, 255, 255, 0.07);
 }
 
 .heading {
-  text-align: center;
-  margin-bottom: 2.25rem;
-  color: #0f172a;
-  font-size: 1.75rem;
+  margin-bottom: 1.75rem;
+  color: var(--color-text);
+  font-family: var(--font-display);
+  font-size: clamp(1.7rem, 3vw, 2.25rem);
+  letter-spacing: -0.04em;
 }
 
 .blogList {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
-  gap: 1.5rem;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr));
+  gap: 1rem;
 }
 
 .blogItem {
   display: flex;
   flex-direction: column;
-  background-color: #ffffff;
-  padding: 1.75rem;
-  border-radius: 12px;
-  border: 1px solid #e2e8f0;
-  box-shadow: 0 1px 3px rgba(15, 23, 42, 0.05);
-  transition: transform 0.2s ease, border-color 0.2s ease, box-shadow 0.2s ease;
+  min-height: 280px;
+  padding: 1.5rem;
+  border-radius: 1rem;
+  border: 1px solid var(--color-border);
+  background: linear-gradient(145deg, rgba(255, 255, 255, 0.035), transparent 70%), var(--color-surface);
+  transition: transform 0.2s ease, border-color 0.2s ease;
 }
 
 .blogItem:hover {
-  transform: translateY(-2px);
-  border-color: #cbd5e1;
-  box-shadow: 0 6px 16px rgba(15, 23, 42, 0.06);
+  transform: translateY(-4px);
+  border-color: #39414b;
 }
 
 .title {
   margin: 0 0 0.75rem;
-  color: #0f172a;
+  color: var(--color-text);
+  font-family: var(--font-display);
   font-size: 1.1rem;
   font-weight: 700;
   line-height: 1.35;
@@ -52,9 +53,9 @@
 .date {
   display: inline-flex;
   align-items: center;
-  color: #1d4ed8;
-  background-color: #eff6ff;
-  border: 1px solid #dbeafe;
+  color: #c8d0d9;
+  background: #1d2229;
+  border: 1px solid var(--color-border);
   border-radius: 999px;
   padding: 0.2rem 0.7rem;
   font-size: 0.8rem;
@@ -64,7 +65,7 @@
 
 .description {
   margin: 0 0 1.35rem;
-  color: #475569;
+  color: var(--color-muted);
   font-size: 0.94rem;
   line-height: 1.6;
 }
@@ -74,7 +75,7 @@
   display: inline-flex;
   align-items: center;
   gap: 0.25rem;
-  color: #2563eb;
+  color: var(--color-accent);
   text-decoration: none;
   font-size: 0.9rem;
   font-weight: 600;
@@ -83,7 +84,7 @@
 }
 
 .readMore:hover {
-  color: #1d4ed8;
+  color: #c4b5fd;
   text-decoration: underline;
   text-underline-offset: 3px;
 }
@@ -99,7 +100,7 @@
 
 @media (max-width: 768px) {
   .blog {
-    padding: 2rem 1rem;
+    padding: 2.5rem 1.25rem 3.5rem;
   }
 
   .blogItem {

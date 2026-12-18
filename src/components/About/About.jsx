@@ -5,14 +5,16 @@ import profileImage from '../../assets/Ruchi_Vora.jpeg';
 export function About() {
   return (
     <section id="about" className={styles.about}>
-      <h2 className={styles.heading}>About Me</h2>
-
       <div className={styles.aboutContent}>
         <div className={styles.aboutText}>
+          <h1 className={styles.heading}>Hello, I&apos;m Ruchi</h1>
+          <p className={styles.intro}>
+            I&apos;m a software developer who loves turning complex ideas into
+            simple, useful products.
+          </p>
           <p>
-            Hello! I&apos;m a <strong>Software Developer</strong> with{' '}
-            <strong>5.5 years of experience</strong> building responsive,
-            user-centric web applications.
+            With <strong>5.5 years of experience</strong>, I build responsive,
+            user-centric web applications and contribute across the full stack.
           </p>
           <p>
             I specialize in frontend development with{' '}
@@ -29,6 +31,14 @@ export function About() {
 
           <div className={styles.linksWrapper}>
             <SocialLinks />
+          </div>
+          <div className={styles.actions}>
+            <a className={styles.primaryAction} href="#experience">
+              Explore my work <span aria-hidden="true">↓</span>
+            </a>
+            <a className={styles.secondaryAction} href="mailto:ruchivora16@gmail.com">
+              Get in touch
+            </a>
           </div>
         </div>
 

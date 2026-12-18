@@ -22,7 +22,7 @@ function SocialLinks() {
     {
       name: 'Email',
       icon: <MdEmail />,
-      url: 'mailto:ruchivora16l@gmail.com',
+      url: 'mailto:ruchivora16@gmail.com',
     },
   ];
 
@@ -33,6 +33,7 @@ function SocialLinks() {
           key={index}
           href={link.url}
           target="_blank"
+          rel="noopener noreferrer"
           className={styles.socialLink}
           aria-label={link.name}
         >

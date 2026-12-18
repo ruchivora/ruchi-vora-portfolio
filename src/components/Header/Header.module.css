@@ -1,47 +1,146 @@
 .header {
-  padding: 1rem 2rem;
-  background-color: #ffffff;
-  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
-  position: fixed;
-  width: 100%;
+  position: sticky;
   top: 0;
   z-index: 1000;
+  width: 100%;
+  padding: 0.9rem 2rem;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.07);
+  background: rgba(11, 13, 16, 0.82);
+  backdrop-filter: blur(18px);
 }
 
 .nav {
   display: flex;
   justify-content: space-between;
   align-items: center;
-  max-width: 1200px;
+  max-width: 1080px;
+  min-height: 2.5rem;
   margin: 0 auto;
+  gap: 2rem;
 }
 
 .logo {
-  font-size: 1.5rem;
-  font-weight: bold;
-  color: #333;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.65rem;
+  color: var(--color-text);
+  font-family: var(--font-display);
+  font-size: 1.05rem;
+  font-weight: 700;
+  text-decoration: none;
+  white-space: nowrap;
+}
+
+.logoMark {
+  display: grid;
+  width: 2rem;
+  height: 2rem;
+  place-items: center;
+  border-radius: 0.65rem;
+  background: var(--color-accent);
+  color: #11150b;
+  font-size: 0.72rem;
+  font-weight: 700;
 }
 
 .navLinks {
   display: flex;
+  align-items: center;
   list-style: none;
-  gap: 2rem;
+  gap: 1.8rem;
 }
 
 .navLinks a {
-  color: #333;
+  color: #c6cbd2;
   text-decoration: none;
-  font-weight: 500;
+  font-size: 0.95rem;
+  font-weight: 600;
+  transition: color 0.2s ease;
 }
 
-.navLinks a:hover {
-  color: #007bff;
+.navLinks a:hover,
+.navLinks a:focus-visible {
+  color: var(--color-accent);
+}
+
+.contactLink {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.6rem 0.9rem;
+  border: 1px solid #3a414b;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.035);
+  color: var(--color-text);
+  font-size: 0.88rem;
+  font-weight: 600;
+  text-decoration: none;
+  transition: border-color 0.2s ease, color 0.2s ease;
+  white-space: nowrap;
+}
+
+.contactLink span {
+  color: var(--color-accent);
+}
+
+.contactLink:hover {
+  border-color: var(--color-accent);
+  color: var(--color-accent);
 }
 
 @media (max-width: 768px) {
-
-  .navLinks {
-    display: none;
+  .header {
+    padding: 0.75rem 1rem;
   }
 
+  .nav {
+    gap: 0.75rem;
+  }
+
+  .logo {
+    gap: 0.45rem;
+    font-size: 0.85rem;
+  }
+
+  .logoMark {
+    width: 1.8rem;
+    height: 1.8rem;
+  }
+
+  .navLinks {
+    gap: 0.85rem;
+  }
+
+  .navLinks a {
+    font-size: 0.82rem;
+  }
+
+  .contactLink {
+    padding: 0.5rem 0.65rem;
+    font-size: 0.8rem;
+  }
+}
+
+@media (max-width: 520px) {
+  .nav {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 0.6rem 1rem;
+  }
+
+  .logo {
+    margin-right: auto;
+  }
+
+  .navLinks {
+    order: 1;
+    width: 100%;
+    justify-content: space-between;
+    padding-top: 0.35rem;
+    border-top: 1px solid rgba(255, 255, 255, 0.07);
+  }
+
+  .contactLink {
+    margin-left: auto;
+  }
 }

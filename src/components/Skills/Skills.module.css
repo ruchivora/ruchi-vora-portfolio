@@ -1,59 +1,49 @@
 .skills {
-  padding: 2rem 2rem;
-  max-width: 1200px;
+  padding: 2.75rem 2rem 4rem;
+  max-width: 1080px;
   margin: 0 auto;
-  background-color: #f8fafc;
+  border-top: 1px solid rgba(255, 255, 255, 0.07);
 }
 
 .heading {
-  text-align: center;
-  margin-bottom: 2rem;
-  color: #0f172a;
-  font-size: 1.75rem;
+  margin-bottom: 1.75rem;
+  color: var(--color-text);
+  font-family: var(--font-display);
+  font-size: clamp(1.7rem, 3vw, 2.25rem);
+  letter-spacing: -0.04em;
 }
 
 .containerBox {
-  background-color: #ffffff;
-  border: 1px solid #e2e8f0;
-  border-radius: 12px;
-  padding: 2rem 2.25rem;
-  box-shadow: 0 1px 3px rgba(15, 23, 42, 0.05);
-  transition: border-color 0.2s ease, box-shadow 0.2s ease;
-}
-
-.containerBox:hover {
-  border-color: #cbd5e1;
-  box-shadow: 0 6px 16px rgba(15, 23, 42, 0.06);
+  padding: 1.75rem;
+  border: 1px solid var(--color-border);
+  border-radius: 1rem;
+  background: linear-gradient(135deg, rgba(255, 255, 255, 0.035), transparent 65%), var(--color-surface);
 }
 
 .skillsList {
   display: flex;
   flex-wrap: wrap;
-  gap: 0.75rem;
+  gap: 0.7rem;
   justify-content: center;
-  max-width: 720px;
-  margin: 0 auto;
 }
 
 .skillItem {
   display: inline-flex;
   align-items: center;
-  gap: 0.55rem;
-  padding: 0.55rem 1.05rem;
-  background-color: #f0f7ff;
-  border: 1.5px solid #93c5fd;
-  border-radius: 999px;
-  color: #0f172a;
-  font-size: 0.9rem;
-  box-shadow: 0 1px 2px rgba(37, 99, 235, 0.06);
-  transition: transform 0.15s ease, border-color 0.15s ease, background-color 0.15s ease, box-shadow 0.15s ease;
+  gap: 0.6rem;
+  padding: 0.65rem 0.9rem;
+  border: 1px solid var(--color-border);
+  border-radius: 0.7rem;
+  background: #15191f;
+  color: var(--color-text);
+  font-size: 0.86rem;
+  transition: transform 0.2s ease, border-color 0.2s ease, background 0.2s ease;
 }
 
 .skillItem:hover {
   transform: translateY(-2px);
-  background-color: #dbeafe;
-  border-color: #2563eb;
-  box-shadow: 0 4px 12px rgba(37, 99, 235, 0.16);
+  border-color: rgba(167, 139, 250, 0.5);
+  background: var(--color-surface-raised);
 }
 
 .skillIcon {
@@ -63,21 +53,21 @@
 }
 
 .skillName {
-  font-weight: 600;
-  color: #0f172a;
+  font-weight: 500;
+  color: #e2e6eb;
 }
 
 @media (max-width: 768px) {
   .skills {
-    padding: 2.5rem 1rem;
+    padding: 2.25rem 1.25rem 3.5rem;
   }
 
   .containerBox {
-    padding: 1.5rem 1.25rem;
+    padding: 1.25rem;
   }
 
   .skillItem {
-    padding: 0.5rem 0.9rem;
-    font-size: 0.86rem;
+    padding: 0.55rem 0.7rem;
+    font-size: 0.8rem;
   }
 }

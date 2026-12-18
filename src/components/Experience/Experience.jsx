@@ -3,6 +3,8 @@ import styles from './Experience.module.css';
 const companies = [
   {
     company: 'Uniqode',
+    websiteLabel: 'uniqode.com',
+    url: 'https://www.uniqode.com',
     roles: [
       {
         title: 'Software Developer 2',
@@ -57,6 +59,8 @@ const companies = [
   },
   {
     company: 'Mirraw',
+    websiteLabel: 'mirraw.com',
+    url: 'https://www.mirraw.com',
     roles: [
       {
         title: 'Software Developer',
@@ -99,6 +103,8 @@ const companies = [
   },
   {
     company: 'Unbox Social',
+    websiteLabel: 'unboxsocial.com',
+    url: 'https://www.unboxsocial.com',
     roles: [
       {
         title: 'Software Developer Intern',
@@ -140,6 +146,18 @@ export function Experience() {
           <article key={entry.company} className={styles.companyCard}>
             <div className={styles.companyHeader}>
               <h3 className={styles.companyName}>{entry.company}</h3>
+              {entry.url && (
+                <a
+                  href={entry.url}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className={styles.companyLink}
+                  aria-label={`Visit ${entry.company} website`}
+                >
+                  <span>{entry.websiteLabel}</span>
+                  <span className={styles.linkArrow} aria-hidden="true">↗</span>
+                </a>
+              )}
             </div>
 
             <div className={styles.roleTimeline}>
